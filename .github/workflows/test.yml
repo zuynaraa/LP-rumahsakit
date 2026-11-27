@@ -1,0 +1,66 @@
+
+name: MedCare DevOps Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+
+  testing:
+    name: CI - Testing
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Testing Website
+        run: |
+          echo "Memulai pengujian website MedCare..."
+
+          test -f index.html
+          test -f style.css
+          test -f script.js
+
+          grep -q "MedCare" index.html
+          grep -q "contactForm" script.js
+
+          echo "Semua pengujian berhasil!"
+
+  deployment:
+    name: CD - Deployment
+    needs: testing
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Website
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - name: Deploy Website
+        id: deployment
+        uses: actions/deploy-pages@v4

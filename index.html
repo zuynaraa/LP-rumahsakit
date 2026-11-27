@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedCare Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><span>+</span> MedCare</div>
+
+        <ul>
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#layanan">Layanan</a></li>
+            <li><a href="#dokter">Dokter</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+
+        <a href="#kontak" class="nav-btn">Hubungi Kami</a>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="badge">Pelayanan Kesehatan Terpercaya</span>
+
+            <h1>Kesehatan Anda,<br>
+                <span>Prioritas Kami.</span>
+            </h1>
+
+            <p>
+                MedCare hadir memberikan pelayanan kesehatan modern,
+                profesional, dan ramah untuk Anda dan keluarga.
+            </p>
+
+            <a href="#layanan" class="btn">Lihat Layanan</a>
+            <a href="#kontak" class="btn-outline">Hubungi Kami</a>
+
+            <div class="stats">
+                <div>
+                    <h3>24 Jam</h3>
+                    <p>Pelayanan</p>
+                </div>
+
+                <div>
+                    <h3>Profesional</h3>
+                    <p>Tenaga Medis</p>
+                </div>
+
+                <div>
+                    <h3>Modern</h3>
+                    <p>Fasilitas</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1000&q=80"
+                 alt="Rumah sakit modern">
+        </div>
+    </section>
+
+    <section class="services" id="layanan">
+        <div class="heading">
+            <span class="badge">Layanan Kami</span>
+            <h2>Pelayanan Kesehatan Terbaik</h2>
+            <p>Berbagai layanan kesehatan tersedia untuk kebutuhan Anda.</p>
+        </div>
+
+        <div class="service-container">
+            <div class="card">
+                <div class="icon">✚</div>
+                <h3>Poli Umum</h3>
+                <p>Pelayanan pemeriksaan kesehatan umum.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">♡</div>
+                <h3>Poli Jantung</h3>
+                <p>Layanan pemeriksaan dan konsultasi jantung.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">✿</div>
+                <h3>Poli Anak</h3>
+                <p>Pelayanan kesehatan untuk anak-anak.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">⌚</div>
+                <h3>IGD 24 Jam</h3>
+                <p>Layanan darurat selama 24 jam.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="doctors" id="dokter">
+        <div>
+            <span class="badge">Tenaga Medis</span>
+            <h2>Didukung Tenaga Medis Profesional</h2>
+
+            <p>
+                Kami berkomitmen memberikan pelayanan kesehatan
+                dengan tenaga medis profesional, ramah, dan berpengalaman.
+            </p>
+
+            <a href="#kontak" class="btn">Konsultasi</a>
+        </div>
+
+        <div>
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=900&q=80"
+                 alt="Dokter">
+        </div>
+    </section>
+
+    <section class="contact" id="kontak">
+        <div class="heading">
+            <span class="badge">Kontak</span>
+            <h2>Hubungi MedCare</h2>
+        </div>
+
+        <div class="contact-container">
+            <div class="card contact-info">
+                <h3>Informasi Rumah Sakit</h3>
+                <p>📍 Jl. Kesehatan No. 10, Indonesia</p>
+                <p>☎ 021-1234-5678</p>
+                <p>✉ info@medcare.example</p>
+                <p>⏰ Pelayanan 24 Jam</p>
+            </div>
+
+            <div class="card">
+                <h3>Kirim Pesan</h3>
+
+                <form id="contactForm">
+                    <input type="text" id="nama"
+                           placeholder="Nama Anda" required>
+
+                    <input type="email" id="email"
+                           placeholder="Email Anda" required>
+
+                    <textarea id="pesan"
+                              placeholder="Pesan Anda"
+                              required></textarea>
+
+                    <button type="submit" class="btn">
+                        Kirim Pesan
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <h3>+ MedCare Hospital</h3>
+        <p>© 2026 MedCare Hospital | Demo Project DevOps</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
